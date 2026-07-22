@@ -1,0 +1,135 @@
+/* ==========================================================
+   STREAMLIT DASHBOARD TEMPLATE
+   Theme : Dark Blue
+   Author: Pavan Kumar
+========================================================== */
+
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+/* Sidebar Background */
+section[data-testid="stSidebar"] {
+    background-color: #111827 !important;
+}
+
+/* Sidebar Navigation */
+div[data-testid="stSidebarNav"] {
+    background-color: #111827 !important;
+    padding-top: 20px;
+}
+
+/* Navigation Buttons */
+a[data-testid="stSidebarNavLink"] {
+    background-color: #1F2937 !important;
+    color: white !important;
+    border-radius: 12px !important;
+    margin: 8px 10px !important;
+    padding: 12px 15px !important;
+    transition: 0.3s;
+}
+
+/* Navigation Text */
+a[data-testid="stSidebarNavLink"] p {
+    color: white !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+}
+
+/* Navigation Emoji */
+a[data-testid="stSidebarNavLink"] span[data-testid="stIconEmoji"] {
+    font-size: 18px !important;
+}
+
+/* Hover */
+a[data-testid="stSidebarNavLink"]:hover {
+    background-color: #2563EB !important;
+}
+
+/* Active Page */
+a[data-testid="stSidebarNavLink"][aria-current="page"] {
+    background-color: #2563EB !important;
+    box-shadow: 0 0 10px rgba(37, 99, 235, 0.5);
+}
+
+/* Active Page Text */
+a[data-testid="stSidebarNavLink"][aria-current="page"] p {
+    color: white !important;
+    font-weight: 700 !important;
+}
+
+/* Collapse Button */
+button[data-testid="stBaseButton-headerNoPadding"] {
+    color: white !important;
+}
+
+
+/* ==========================================================
+   METRIC CARDS
+========================================================== */
+
+div[data-testid="stMetric"] {
+    background-color: #111827;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+
+/* ==========================================================
+   SEGMENTED CONTROL
+========================================================== */
+
+/* All buttons */
+button[data-variant="segmented_control"] {
+    height: 70px !important;
+    border-radius: 12px !important;
+}
+
+/* Text */
+button[data-variant="segmented_control"] p {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+}
+
+/* Selected button */
+button[data-variant="segmented_control"][data-selected="true"] {
+    background-color: #2563EB !important;
+    color: white !important;
+    border: 3px solid #D1D5DB !important;
+}
+
+/* Selected text */
+button[data-variant="segmented_control"][data-selected="true"] p {
+    color: white !important;
+    font-weight: 700 !important;
+}
+
+/* Space below */
+div[data-testid="stButtonGroup"] {
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================================
+   SLIDER
+========================================================== */
+
+/* Active track */
+div[data-baseweb="slider"] div[role="slider"] + div {
+    background-color: #2563EB !important;
+}
+
+/* Slider thumb */
+div[data-baseweb="slider"] div[role="slider"] {
+    background-color: #2563EB !important;
+    border: 2px solid white !important;
+}
+
+/* Value label */
+div[data-baseweb="slider"] div[role="slider"] span {
+    color: #2563EB !important;
+}
